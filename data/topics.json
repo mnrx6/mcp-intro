@@ -1,0 +1,47 @@
+[
+    {
+        "id": "python-decorators",
+        "title": "Python Decorators",
+        "summary": "Decorators allow you to extend the behavior of functions without modifying their original code.",
+        "prerequisites": ["Functions", "Scope", "Closures"],
+        "key_concepts": ["Wrapper functions", "Higher-order functions", "Decorator syntax"],
+        "common_mistakes": ["Forgetting to return the wrapper function"],
+        "practice_idea": "Create a decorator that logs function calls."
+    },
+    {
+        "id": "python-list-comprehensions",
+        "title": "Python List Comprehensions",
+        "summary": "A concise way to create lists from iterable objects.",
+        "prerequisites": ["Lists", "Loops", "Conditions"],
+        "key_concepts": ["Iteration", "Filtering", "Expressions"],
+        "common_mistakes": ["Making expressions too complicated"],
+        "practice_idea": "Create a list containing the squares of even numbers."
+    },
+    {
+        "id": "python-oop",
+        "title": "Object-Oriented Programming",
+        "summary": "A programming approach that organizes code using classes and objects.",
+        "prerequisites": ["Variables", "Functions"],
+        "key_concepts": ["Classes", "Objects", "Inheritance", "Encapsulation"],
+        "common_mistakes": ["Forgetting to use self in instance methods"],
+        "practice_idea": "Create a Student class with attributes and methods."
+    },
+    {
+        "id": "python-recursion",
+        "title": "Python Recursion",
+        "summary": "A technique where a function calls itself to solve smaller parts of a problem.",
+        "prerequisites": ["Functions", "Conditions"],
+        "key_concepts": ["Base case", "Recursive case", "Call stack"],
+        "common_mistakes": ["Missing the base case"],
+        "practice_idea": "Write a recursive function to calculate a factorial."
+    },
+    {
+        "id": "python-async",
+        "title": "Asynchronous Programming",
+        "summary": "A programming approach that allows tasks to make progress while waiting for other operations.",
+        "prerequisites": ["Functions", "Exception handling"],
+        "key_concepts": ["Async", "Await", "Coroutines", "Event loop"],
+        "common_mistakes": ["Forgetting to await a coroutine"],
+        "practice_idea": "Run multiple asynchronous tasks using asyncio."
+    }
+]
